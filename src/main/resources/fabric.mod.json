@@ -1,0 +1,23 @@
+
+{
+  "schemaVersion": 1,
+  "id": "rangeattack",
+  "version": "${version}",
+  "name": "Range Attack",
+  "description": "A forward area attack mod for Minecraft 1.20.1",
+  "authors": [
+    "RangeAttack Team"
+  ],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.rangeattack.RangeAttack"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
